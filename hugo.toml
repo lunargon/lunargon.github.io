@@ -1,0 +1,21 @@
+baseURL = 'https://lunargon.github.io/'
+theme = 'PaperMod'
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = false   # en ở gốc /, vi ở /vi/
+[languages]
+  [languages.en]
+    languageName = 'English'
+    weight = 1
+    title = 'Lunor Blog'
+  [languages.vi]
+    languageName = 'Tiếng Việt'
+    weight = 2
+    title = 'Lunor Blog'
+
+[caches.images]
+dir = ':cacheDir/images'    # cần cho CI, cả GitHub lẫn Cloudflare đều yêu cầu
+
+[params]
+ShowToc = true              # tùy chọn: mục lục, thời gian đọc, nút copy code
+ShowReadingTime = true
+ShowCodeCopyButtons = true
