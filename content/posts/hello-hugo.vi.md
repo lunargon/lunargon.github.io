@@ -29,7 +29,18 @@ Mục tiêu chính là để mình ghi lại devlog, devnote: những gì mình 
 Ngoài ra mình là người khá low-key, hầu như không đăng bài lên mạng xã hội. Nhưng viết blog thì cảm giác như chỉ có mình với những trang ghi chú của mình, nên mình nghĩ sẽ ổn thôi.
 
 ## 🛠️ Mình dùng gì để xây dựng blog?
-Như mình nói ở trên mình cũng người khá ngại để người khác đánh giá này kia. Lúc đầu mình tính dùng các Frontend framework để build như Svelte hay nhẹ hơn HTMX nhưng mà mình muốn chỉ làm blog và không tương tác gì. Nên tìm được Hugo này. 
+
+Mình chọn **Hugo**.
+ 
+Thật ra để viết blog bằng Markdown thì có rất nhiều lựa chọn: Jekyll, Astro, Docusaurus, Next.js, ... Lúc đầu mình cũng tính tự dựng bằng một framework frontend như Svelte, hay nhẹ hơn là HTMX. Nhưng mình chỉ muốn một blog để đọc, không cần tương tác gì, nên không muốn ôm cả một hệ sinh thái frontend chỉ để render vài trang chữ.
+ 
+Còn lý do mình chọn Hugo thay vì các công cụ còn lại:
+ 
+- **Viết hoàn toàn bằng Go.** Go là ngôn ngữ chính của mình, nên dùng một công cụ cùng ngôn ngữ cho cảm giác rất gần gũi. Hugo là một binary duy nhất, tải về là chạy, không cần Node, npm hay một cây dependency dài ngoằng. Hệ thống template cũng dựa trên template của Go, và nếu tò mò, mình có thể mở source ra xem nó build như thế nào.
+- **Build rất nhanh.** Cả site build xong chỉ trong tích tắc, sửa gì thấy ngay trên local nên viết bài rất đã.
+- **Static files.** Kết quả build chỉ là HTML/CSS tĩnh, không cần server, không cần database. Site nhẹ, ít bề mặt tấn công, và có thể host ở hầu như bất cứ đâu.
+- **Markdown + front matter.** Mình chỉ cần tập trung vào nội dung, còn lại Hugo lo.
+- **Đủ dùng và không dư thừa.** Đúng thứ mình cần: một blog gọn, nhanh, không phức tạp.
 
 ## 📚 Blog sẽ có những đề tài gì?
 - Technical: Chắc chắn rồi. Vì mình viết technical blog nói về thứ khác thì hơi kì đúng chứ ? Ngoài ra sẽ chia sẻ những open source mình từng đóng góp nữa.
