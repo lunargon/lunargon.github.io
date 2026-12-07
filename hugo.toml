@@ -1,6 +1,7 @@
 baseURL = 'https://lunargon.github.io/'
 theme = 'PaperMod'
 defaultContentLanguage = 'en'
+enableEmoji = true
 defaultContentLanguageInSubdir = false   # en ở gốc /, vi ở /vi/
 [languages]
   [languages.en]
